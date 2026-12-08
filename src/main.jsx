@@ -76,7 +76,7 @@ function App() {
         <div className="right-card soft"><Sparkles size={18}/><strong>Eazy Assist</strong><p>Get help finding, planning and getting things done.</p><button onClick={()=>go('Eazy Assist')}>Open Assist <ArrowUpRight size={14}/></button></div>
       </aside>
     </div>
-    <footer><span>© 2026 Eazy</span><a href="/policies/">Policies</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/child-safety/">Child Safety</a><a href="/delete-account/">Delete Account</a><a href="/support/">Support</a><a href="/contact/">Contact</a></footer>
+    <footer><span>© 2026 Eazy</span><a href="/policies/">Policy Centre</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/community-guidelines/">Community Guidelines</a><a href="/child-safety/">Child Safety</a><a href="/delete-account/">Delete Account</a><a href="/support/">Support</a><a href="/contact/">Contact</a></footer>
   </div>
 }
 
