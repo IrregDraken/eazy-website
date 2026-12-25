@@ -1,21 +1,134 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Privacy Policy | Eazy</title><style>
-:root{color-scheme:light;--ink:#10231a;--muted:#5d7064;--green:#147a45;--lime:#b5ff55;--line:#e3ebe5;--paper:#f7faf7}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-header,main,footer{width:min(920px,calc(100% - 40px));margin:auto}header{padding:28px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
-.brand{font-weight:900;letter-spacing:.02em;color:var(--ink);text-decoration:none;font-size:22px}.brand b{color:var(--green)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a,footer a{color:var(--green);text-decoration:none;font-size:14px}
-main{padding:58px 0 72px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--green);font-size:11px;font-weight:800}h1{font-size:clamp(34px,6vw,54px);line-height:1.08;letter-spacing:-.04em;margin:10px 0 14px}h2{font-size:22px;line-height:1.25;margin:34px 0 8px}p,li{color:#34483b}p.lead{font-size:19px;color:var(--muted);max-width:720px}
-.notice{border:1px solid #e8c978;background:#fff8e6;border-radius:14px;padding:18px 20px;margin:28px 0}.notice strong{display:block;color:#704b00}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:22px;margin:16px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.tile{display:block;background:white;border:1px solid var(--line);border-radius:16px;padding:20px;color:var(--ink);text-decoration:none}.tile strong{display:block;font-size:17px}.tile span{font-size:14px;color:var(--muted)}
-footer{padding:24px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px}
-a{color:var(--green)}ul{padding-left:22px}li{margin:6px 0}.meta{font-size:13px;color:var(--muted)}@media(max-width:600px){header{align-items:flex-start;gap:12px;flex-direction:column}main{padding-top:38px}}
-</style></head><body><header><a class="brand" href="/">E<b>azy</b></a><nav><a href="/policies/">Policy centre</a><a href="/support/">Support</a><a href="/contact/">Contact</a></nav></header><main><div class="eyebrow">PRIVACY</div><h1>Privacy Policy</h1><p class="lead">How Eazy handles information when you use its mobile application and related services.</p><div class="notice"><strong>Publication status: Draft for internal review</strong>This page is being prepared for Eazy's public policy centre. It is not yet the final policy and must not be submitted to Google Play as a completed policy URL until the verification items are resolved and the approved version is published.</div>
-<h2>Who operates Eazy</h2><p>Eazy is operated by Thonydynamics (“Eazy”, “we”, “us”). The registered legal name, business address and privacy contact details must be confirmed before this policy is published.</p>
-<h2>Information categories to verify</h2><p>The Eazy application includes account, profile, social, chat, marketplace, wallet, location, translation, notification and AI-assistance features. Before publication, the product and engineering teams must confirm the exact information collected by each enabled feature, including:</p>
-<ul><li>Account identifiers and contact details used for registration and authentication.</li><li>Profile information, user-generated posts, messages, comments, media and marketplace activity.</li><li>Location information when a user enables location-based features.</li><li>Payment, wallet, transaction and order information, including records retained by payment or banking partners.</li><li>Device, diagnostic, security, notification and usage information where collected.</li><li>Information submitted to translation, mapping, AI, authentication, hosting, storage and messaging providers.</li></ul>
-<h2>How information is used</h2><p>Purposes must be mapped to actual production behaviour before publication. Expected product purposes include account operation, communication, marketplace services, payment processing, security, support, location features and user-requested assistance.</p>
-<h2>Sharing and service providers</h2><p>The final policy must identify the actual providers and the data each receives. The repository references Firebase, Supabase, Railway, Paystack, Google Maps, Google translation services, DeepL, push-notification services and AI-provider integration. Confirm which providers are enabled in production and their precise roles before naming them as active recipients.</p>
-<h2>Retention and deletion</h2><p>Users must be able to request account deletion through Eazy and through the external process at <a href="/delete-account/">eazy.name.ng/delete-account/</a>. Some financial, transaction, fraud-prevention or security records may require retention. Exact categories, legal bases and retention periods remain to be confirmed. Account deactivation alone is not deletion.</p>
-<h2>Security and international transfers</h2><p>Describe implemented safeguards, hosting regions, cross-border transfers and provider arrangements only after they have been verified.</p>
-<h2>Your choices and privacy requests</h2><p>Provide a verified privacy contact and explain how users can exercise applicable access, correction, objection and deletion rights. The privacy inbox and response workflow must be tested before publication.</p>
-<h2>Children</h2><p>Eazy is intended for adults aged 18 and above. The service must not be used to exploit or endanger children. Child-safety reporting is described in the <a href="/child-safety/">Child Safety Standards</a>.</p>
-<h2>Changes</h2><p>Record the effective date, version history and how users will be notified of material changes.</p>
-<p class="meta">Effective date: not set · Version: draft 0.1</p></main><footer><span>© 2026 Thonydynamics · Eazy</span><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/child-safety/">Child safety</a><a href="/delete-account/">Delete account</a></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Read the Eazy Privacy Policy, including the information we collect, how we use and share it, location and wallet data, retention, and your privacy choices.">
+  <link rel="canonical" href="https://eazy.name.ng/privacy/">
+  <meta name="theme-color" content="#ffffff">
+  <title>Privacy Policy | Eazy</title>
+  <style>
+    :root{color-scheme:light;--ink:#14231b;--muted:#58675e;--green:#16834a;--line:#e4ebe6;--paper:#f7faf8}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.75 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+    header,main,footer{width:min(900px,calc(100% - 40px));margin:auto}header{padding:22px 0;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{font-weight:900;letter-spacing:-.03em;color:var(--ink);text-decoration:none;font-size:23px}.brand b{color:var(--green)}nav{display:flex;gap:20px;flex-wrap:wrap}nav a,footer a{color:var(--green);text-decoration:none;font-size:14px}
+    main{padding:54px 0 76px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;color:var(--green);font-size:11px;font-weight:800}h1{font-size:clamp(36px,6vw,56px);line-height:1.08;letter-spacing:-.045em;margin:10px 0 14px}h2{font-size:22px;line-height:1.3;margin:38px 0 10px;letter-spacing:-.02em}h3{font-size:17px;margin:22px 0 6px}p,li{color:#35463b}p.lead{font-size:19px;color:var(--muted);max-width:760px}.meta{font-size:13px;color:var(--muted)}
+    .summary{background:#edf7f0;border:1px solid #d7eadc;border-radius:14px;padding:18px 20px;margin:26px 0}.summary strong{display:block;color:#145b35;margin-bottom:4px}.contents{background:white;border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin:24px 0}.contents strong{display:block;margin-bottom:8px}.contents ul{columns:2;gap:28px;margin:0;padding-left:20px}.contents li{margin:4px 0}.contents a{color:var(--green);text-decoration:none}
+    a{color:var(--green)}ul{padding-left:23px}li{margin:7px 0}.callout{border-left:3px solid var(--green);padding:4px 0 4px 16px;color:var(--muted)}
+    footer{padding:24px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+    @media(max-width:620px){header{align-items:flex-start;gap:12px;flex-direction:column}main{padding-top:38px}.contents ul{columns:1}}
+  </style>
+</head>
+<body>
+<header>
+  <a class="brand" href="https://eazy.name.ng/">E<b>azy</b></a>
+  <nav aria-label="Main links"><a href="/terms/">Terms</a><a href="/delete-account/">Delete account</a><a href="/support/">Support</a></nav>
+</header>
+<main>
+  <p class="eyebrow">EAZY · PRIVACY</p>
+  <h1>Privacy Policy</h1>
+  <p class="lead">This policy explains what information Eazy processes, why it is used, when it is shared, and the choices available to you when you use the Eazy mobile application and related services.</p>
+  <p class="meta"><strong>Effective date:</strong> 25 December 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 25 December 2026</p>
+
+  <div class="summary"><strong>In brief</strong>
+    Eazy uses information to operate accounts, enable communication and social features, provide discovery and marketplace services, support wallet and payment activity, and deliver features you choose to use. Location is processed for location features when you grant the relevant device permission. We do not sell personal information. You can contact <a href="mailto:privacy@eazy.name.ng">privacy@eazy.name.ng</a> with privacy requests.
+  </div>
+
+  <nav class="contents" aria-label="Contents"><strong>On this page</strong><ul>
+    <li><a href="#operator">Who operates Eazy</a></li><li><a href="#information">Information we process</a></li>
+    <li><a href="#use">How we use information</a></li><li><a href="#location">Location and sharing</a></li>
+    <li><a href="#wallet">Wallet and payments</a></li><li><a href="#sharing">When information is shared</a></li>
+    <li><a href="#retention">Retention and deletion</a></li><li><a href="#security">Security</a></li>
+    <li><a href="#transfers">International processing</a></li><li><a href="#rights">Your choices and rights</a></li>
+    <li><a href="#children">Age requirements</a></li><li><a href="#changes">Policy changes</a></li><li><a href="#contact">Contact</a></li>
+  </ul></nav>
+
+  <h2 id="operator">1. Who operates Eazy</h2>
+  <p>Eazy is operated by <strong>Thonydynamics</strong> (“Eazy”, “we”, “us” or “our”). In this policy, “you” means a person who uses Eazy or interacts with our services.</p>
+
+  <h2 id="information">2. Information we process</h2>
+  <p>The information processed depends on the features you use, the permissions you grant, and your interactions with other users. It may include:</p>
+  <ul>
+    <li><strong>Account and authentication information:</strong> account identifiers, username, contact details supplied during registration, authentication identifiers, and account security or recovery information.</li>
+    <li><strong>Profile and social information:</strong> profile details, profile images, posts, comments, reactions, follows, friend requests, and other content or interactions you choose to create.</li>
+    <li><strong>Messages and media:</strong> chat content, attachments, images, videos, and related delivery or interaction information needed to provide messaging and social features.</li>
+    <li><strong>Marketplace and service activity:</strong> listings, searches, enquiries, orders, seller or buyer interactions, and information you submit when using marketplace or service features.</li>
+    <li><strong>Location information:</strong> device location, which may be precise, together with location-sharing settings and information needed to show nearby users or places when you enable location-based features.</li>
+    <li><strong>Wallet and transaction information:</strong> wallet account identifiers, transaction references, amounts, timestamps, transaction status, payment-related records, and information needed to support, reconcile, secure, or investigate transactions.</li>
+    <li><strong>Device and technical information:</strong> device and app identifiers, operating system and app version, IP address, diagnostic and crash information, security events, and notification tokens where these are generated or collected by the services you use.</li>
+    <li><strong>Support and feature inputs:</strong> information you send to customer support, Eazy Assist, translation, search, or other tools when you choose to use them.</li>
+  </ul>
+  <p>Some information is provided by you; some is generated when you use Eazy; and some may be received from service providers that help authenticate, process payments, deliver notifications, prevent abuse, or provide a feature you requested.</p>
+
+  <h2 id="use">3. How we use information</h2>
+  <p>We use information for the following purposes, as applicable to the feature:</p>
+  <ul>
+    <li>create, authenticate, maintain, and secure your account;</li>
+    <li>display your profile and provide social, messaging, and community functions;</li>
+    <li>operate discovery, search, marketplace, listings, and service features;</li>
+    <li>provide wallet functionality, process or reconcile payments, and maintain transaction records;</li>
+    <li>provide location-based functions that you enable, including nearby discovery and voluntary location sharing;</li>
+    <li>respond to support requests and communicate service, security, or policy notices;</li>
+    <li>provide requested AI assistance, translation, mapping, and related functionality;</li>
+    <li>detect fraud, spam, abuse, unauthorised access, and violations of our terms;</li>
+    <li>diagnose errors, maintain reliability, and improve the security and performance of Eazy; and</li>
+    <li>comply with applicable law and enforce our agreements.</li>
+  </ul>
+
+  <h2 id="location">4. Location and location sharing</h2>
+  <p>Eazy's location features are optional and require the relevant device permission. Depending on the feature you choose, Eazy may process your device's location to show nearby users or places, support map functions, or share your location with people you choose.</p>
+  <p>Location sharing is controlled through the app's available sharing settings and device permissions. Only enable sharing when you are comfortable with the audience selected in the app. You can stop location access by changing the app's location permission in your device settings and can stop active sharing using the in-app controls where available. Disabling permission may make location-dependent features unavailable.</p>
+  <p>Map and place searches may be processed by mapping providers to return maps, coordinates, addresses, or place information. Those providers may process the request and technical information under their own privacy terms.</p>
+
+  <h2 id="wallet">5. Wallet and payments</h2>
+  <p>When you use Eazy Wallet or payment-related features, we process information needed to display balances, record wallet activity, initiate or receive payments, reconcile transactions, provide support, and detect fraud. Payment service providers, including Paystack where used for a transaction, may separately collect and process payment credentials and transaction information under their own privacy notices and terms.</p>
+  <p>We do not intend to use this policy to suggest that Eazy stores full payment-card credentials. The payment provider's own systems handle the payment credentials it requests. Eazy may retain transaction references, amounts, statuses, and related ledger or audit records needed to operate the wallet and meet legal, accounting, security, and dispute-resolution requirements.</p>
+
+  <h2 id="sharing">6. When information is shared</h2>
+  <p>We do not sell your personal information. We may disclose or make information available in these circumstances:</p>
+  <ul>
+    <li><strong>With other users:</strong> information you place on your profile, publish, send, or deliberately share is visible to the recipients or audience associated with that feature. Location is shared only through location features and settings you choose to use.</li>
+    <li><strong>Service providers:</strong> trusted vendors that provide hosting, databases, authentication, storage, payment processing, maps and geocoding, translation, AI assistance, notifications, communications, analytics, security, or customer support. They may process information only as needed to provide or protect their services to us.</li>
+    <li><strong>Legal and safety reasons:</strong> where disclosure is required by law, valid legal process, or is reasonably necessary to protect users, the public, Eazy, or our legal rights.</li>
+    <li><strong>Business changes:</strong> in connection with a merger, restructuring, financing, or transfer of the service, subject to appropriate safeguards and applicable law.</li>
+    <li><strong>At your direction:</strong> when you ask us to connect to or share information with another service or person.</li>
+  </ul>
+  <p>Depending on the feature and current configuration, service providers may include infrastructure and database providers such as Railway, Supabase, or Firebase; payment providers such as Paystack; mapping and translation providers such as Google Maps Platform and Google Cloud; translation services such as DeepL; and AI providers used to answer requests submitted to Eazy Assist. The provider involved depends on the feature, request, and active service configuration.</p>
+  <p>When you submit text, files, or prompts to a third-party-powered feature such as translation or AI assistance, the content and necessary request metadata may be sent to the provider that performs that feature. Do not submit information to those features that you are not comfortable sharing with the relevant provider.</p>
+
+  <h2 id="retention">7. Retention and deletion</h2>
+  <p>We keep information for as long as reasonably necessary for the purposes described in this policy, including providing the service, maintaining account security, resolving disputes, enforcing our agreements, and meeting legal, tax, accounting, or regulatory obligations. Retention periods vary by information type and purpose. Transaction and fraud-prevention records may need to be retained after an account is closed where the law or legitimate operational needs require it.</p>
+  <p>You can request deletion of your Eazy account and associated personal information through the in-app account controls where available or through our public <a href="/delete-account/">account deletion page</a>. If you cannot access the app, email <a href="mailto:privacy@eazy.name.ng">privacy@eazy.name.ng</a> from an address that allows us to verify and respond to your request. We may ask for reasonable information to verify that you control the account.</p>
+  <p>When a deletion request is completed, we delete or de-identify information that we are not required or otherwise permitted to retain. Information already shared with other users may remain in their own records or screenshots, and information held independently by third-party providers is subject to their processes and policies. We will explain if any information must be retained and why, where required by law.</p>
+
+  <h2 id="security">8. Security</h2>
+  <p>We use technical and organisational measures designed to protect information against unauthorised access, loss, misuse, alteration, or disclosure. No internet service or storage method can be guaranteed to be completely secure. You should use a strong, unique password where applicable, protect your device, and notify us promptly if you believe your account has been compromised.</p>
+
+  <h2 id="transfers">9. International processing</h2>
+  <p>Eazy and its service providers may process or store information in countries other than the country where you live. Where information is transferred across borders, we take steps intended to ensure that the transfer and subsequent processing are subject to appropriate safeguards and applicable data-protection requirements.</p>
+
+  <h2 id="rights">10. Your choices and privacy rights</h2>
+  <p>You can review and update certain profile information through the app. You can manage device permissions, including location and notifications, through your device settings. You can also request access to, correction of, or deletion of personal information, and exercise other rights available under applicable data-protection law.</p>
+  <p>For a privacy request, contact <a href="mailto:privacy@eazy.name.ng">privacy@eazy.name.ng</a>. Please describe the request and identify the account concerned without sending passwords or payment credentials. We may need to verify your identity before acting. We will respond within the period required by applicable law.</p>
+  <p>For users in Nigeria, applicable rights and obligations may arise under the Nigeria Data Protection Act 2023 and related regulations and guidance. The rights available to you may depend on your location and the circumstances of the processing.</p>
+
+  <h2 id="children">11. Age requirements</h2>
+  <p>Eazy is intended for people aged 18 and older. We do not knowingly permit children under 18 to create or maintain an Eazy account. If you believe a person under 18 is using Eazy or that information about a child has been submitted to us, contact <a href="mailto:child-safety@eazy.name.ng">child-safety@eazy.name.ng</a> so the matter can be reviewed.</p>
+
+  <h2 id="changes">12. Changes to this policy</h2>
+  <p>We may update this policy when Eazy's features, service providers, legal requirements, or data practices change. The “Last updated” date at the top shows when the current version was published. Where required, we will provide additional notice of material changes.</p>
+
+  <h2 id="contact">13. Contact us</h2>
+  <p>For questions, requests, or concerns about this Privacy Policy or Eazy's handling of personal information, contact:</p>
+  <p><strong>Thonydynamics · Eazy Privacy Team</strong><br>
+  Email: <a href="mailto:privacy@eazy.name.ng">privacy@eazy.name.ng</a><br>
+  Website: <a href="https://eazy.name.ng/">https://eazy.name.ng/</a></p>
+  <p class="callout">This policy applies to the Eazy mobile application and related Eazy services. Feature availability and the information processed may change as services are updated.</p>
+</main>
+<footer>
+  <span>© 2026 Thonydynamics · Eazy</span>
+  <a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/child-safety/">Child safety</a><a href="/delete-account/">Delete account</a><a href="/support/">Support</a>
+</footer>
+</body>
+</html>
