@@ -1,23 +1,19 @@
 import React, { useEffect, useState } from 'react';
-import { initializeApp, getApps } from 'firebase/app';
-import { getAuth, verifyPasswordResetCode, confirmPasswordReset } from 'firebase/auth';
 import { ArrowLeft, CheckCircle2, Eye, EyeOff, LockKeyhole, ShieldCheck } from 'lucide-react';
 import './reset-password.css';
 
-const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
-  appId: import.meta.env.VITE_FIREBASE_APP_ID,
-};
-
-function getAuthClient() {
-  if (!firebaseConfig.apiKey || !firebaseConfig.authDomain || !firebaseConfig.projectId) {
-    throw new Error('Password recovery is temporarily unavailable. Please contact Eazy support.');
+const API_BASE = (import.meta.env.VITE_EAZY_API_URL || 'https://api.eazy.name.ng/v1').replace(/\\/+$/, '');
+async function apiPost(path, body) {
+  const response = await fetch(`${API_BASE}${path}`, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', accept: 'application/json' },
+    body: JSON.stringify(body)
+  });
+  const payload = await response.json().catch(() => ({}));
+  if (!response.ok || payload.success === false) {
+    throw new Error(payload?.error?.message || 'Password recovery is temporarily unavailable.');
   }
-  const app = getApps().find(item => item.name === 'eazy-recovery') ??
-    initializeApp(firebaseConfig, 'eazy-recovery');
-  return getAuth(app);
+  return payload.data ?? payload;
 }
 
 export default function ResetPassword() {
@@ -41,7 +37,8 @@ export default function ResetPassword() {
         return;
       }
       try {
-        const address = await verifyPasswordResetCode(getAuthClient(), code);
+        const result = await apiPost('/auth/password-reset/verify', { oobCode: code });
+        const address = result.email;
         if (active) setEmail(address);
       } catch {
         if (active) setError('This recovery link has expired or has already been used. Request a new link from the Eazy app.');
@@ -59,12 +56,10 @@ export default function ResetPassword() {
     if (password !== confirm) return setError('The passwords do not match.');
     setSaving(true);
     try {
-      await confirmPasswordReset(getAuthClient(), code, password);
+      await apiPost('/auth/password-reset/confirm', { oobCode: code, newPassword: password });
       setComplete(true);
     } catch (e) {
-      setError(e?.code === 'auth/weak-password'
-        ? 'Choose a stronger password.'
-        : 'We could not reset your password. Request a fresh recovery link and try again.');
+      setError(e?.message || 'We could not reset your password. Request a fresh recovery link and try again.');
     } finally { setSaving(false); }
   }
 
