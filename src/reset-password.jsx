@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { ArrowLeft, CheckCircle2, Eye, EyeOff, LockKeyhole, ShieldCheck } from 'lucide-react';
 import './reset-password.css';
 
-const API_BASE = (import.meta.env.VITE_EAZY_API_URL || 'https://api.eazy.name.ng/v1').replace(/\\/+$/, '');
+const API_BASE = (import.meta.env.VITE_EAZY_API_URL || 'https://api.eazy.name.ng/v1').replace(/\/+$/, '');
 async function apiPost(path, body) {
   const response = await fetch(`${API_BASE}${path}`, {
     method: 'POST',
