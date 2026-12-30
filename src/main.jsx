@@ -6,6 +6,7 @@ import {
   Play, ArrowUpRight, Download, LockKeyhole, Sparkles, Menu, X
 } from 'lucide-react';
 import './styles.css';
+import ResetPassword from './reset-password.jsx';
 
 const nav = [
   ['Home', Home], ['Discover', Search], ['Chat', MessageCircle],
@@ -114,4 +115,4 @@ function SettingsPage(){return <div className="content"><PageTitle kicker="SETTI
 
 function PageTitle({kicker,title,text}){return <div className="page-title"><p className="eyebrow green">{kicker}</p><h1>{title}</h1><p>{text}</p></div>}
 
-createRoot(document.getElementById('root')).render(<App/>);
+createRoot(document.getElementById('root')).render(window.location.pathname.replace(/\\/+$/, '') === '/reset-password' ? <ResetPassword/> : <App/>);
